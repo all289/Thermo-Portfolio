@@ -69,7 +69,7 @@ h2 > hg(13.02), so state 2 is superheated.
 Required complete R-1234yf state table showing pressure, temperature or phase description,
 enthalpy, and any required entropy or specific-volume values:
 
-<img src="/assets/images/Screenshot 2026-12-05 124503.png" alt="R-1234yf state table">
+<img src="./images/Screenshot 2026-12-05 124503.png" alt="R-1234yf state table">
 
 /
 
@@ -101,7 +101,7 @@ COPR = ˙Qe/˙Wc = 6.50 kW / 1.980 kW = 3.283
 
 Required comparison table containing all R-134a and R-1234yf performance quantities:
 
-<img src="/assets/images/Screenshot 2026-12-05 130336.png" alt="Performance comparison table">
+<img src=".images/Screenshot 2026-12-05 130336.png" alt="Performance comparison table">
 
 /
 
