@@ -7,10 +7,10 @@
 
 
 # Site Settings
-"Anna Levy"                    : Your Name
-"Anna Levy"                     : Your Name
+title                    : Anna Levy
+name                     : Anna Levy
 
-"Environmental Engineering student at Cornell. I enjoy working on problems centered around clean and reliable energy."              : "Mechanical engineering student at Cornell. [What you like working on.]"
+description              : "Environmental Engineering student at Cornell. I enjoy working on problems centered around clean and reliable energy."
 
 # Theme and Style
 theme: jekyll-theme-minimal
